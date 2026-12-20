@@ -1,0 +1,1 @@
+import{f as e}from"./D6h0XVUw.js";import{n as t}from"./DO6SWy29.js";var n=(n,r,i,a)=>a>0?t(r,a)[e(-i*n,r)]:-1,r=(t,n,r)=>e(Math.round(-r*t),n);export{n,r as t};

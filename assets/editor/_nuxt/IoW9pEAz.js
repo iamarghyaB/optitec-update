@@ -1,0 +1,1 @@
+function e(e,t,n,r,i,a,o){let s=Math.cos(n),c=Math.sin(n),l=e*s+t*c,u=-e*c+t*s,d=l,f=0;if(Math.abs(r)>1e-6){let e=i/r;d=e*Math.sin(l/e),f=e*(1-Math.cos(l/e))}return f+=a*Math.sin(2*Math.PI*u/i+o),[d*s-u*c,d*c+u*s,f]}export{e as t};

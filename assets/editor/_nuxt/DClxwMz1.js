@@ -1,0 +1,1 @@
+function e(e,t,n,r){if(r<=0)return 1;let i=(e-t)/Math.max(1,n-t),a=1-Math.min(i*(1+r*r*20),1)*r;return Math.min(1,Math.max(0,a))}function t(t,n,r,i,a){t.forEach((t,o)=>{t.material.uniforms.opacity.value=e(n[o],r,i,a)})}export{t as n,e as t};
